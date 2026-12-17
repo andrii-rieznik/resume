@@ -122,6 +122,21 @@
   \vspace{0.5em}
 }
 
+% Used to format job listing (without list — free-form text)
+\newenvironment{rSubsection*}[4]{
+  %%%%%%%%%%%%%%%%%%%%%% Default Layout: %%%%%%%%%%%%%%%%%%%%%%%%
+  %%    Employer (bold)                     Dates (regular)    %%
+  %%    Title (emphasis)                Location (emphasis)    %%
+  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+  \textbf{#1}                 \hfill                  {    #2}% Stop a space
+  \ifthenelse{\equal{#3}{}}{}{
+  \\
+  \emph{#3}                \hfill                  \emph{#4}% Stop a space
+  }%
+   \smallskip\par\nobreak\ignorespaces
+}{\par\vspace{0.5em}}
+
+
 \def\namesize{\huge}
 \def\nameskip{\medskip}
 \def\addressskip{\smallskip}

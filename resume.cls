@@ -19,6 +19,7 @@
 \usepackage[parfill]{parskip}       % Do not indent paragraphs
 \usepackage{array}                  % required for boldface tabular columns
 \usepackage{hyperref}
+\usepackage{fontawesome} 
 \usepackage{ifthen}
 
 \hypersetup{
